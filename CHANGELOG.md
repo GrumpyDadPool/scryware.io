@@ -2,6 +2,16 @@
 
 All notable changes to scryware.io are documented here.
 
+## 2026-12-07
+
+### Added
+- Umbra Field for Desktop section: launch copy, hero image and the wallpaper zip download. The zip was refreshed twice since: once with the final approved build, and once when the black hole took its colour from the battery gradient.
+
+### Changed
+- The Scryware logo v3 lockup (Orbitron Black, SCRY white, WAR teal, node glyph as the E) is now used across the site.
+- Owner identity and location wording removed from the site; homepage game tiles reworked.
+- Games page: Tornado Evolution and Wizard Idle Defense added with descriptions, marked as coming soon.
+
 ## 2026-11-30
 
 ### Added
