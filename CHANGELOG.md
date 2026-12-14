@@ -2,6 +2,12 @@
 
 All notable changes to scryware.io are documented here.
 
+## 2026-12-14
+
+### Added
+- A site analytics tag and a sitemap.
+- Project instruction files.
+
 ## 2026-12-07
 
 ### Added
