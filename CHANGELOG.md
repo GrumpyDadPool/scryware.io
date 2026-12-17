@@ -2,6 +2,12 @@
 
 All notable changes to scryware.io are documented here.
 
+## 2026-12-17
+
+### Changed
+- Umbra Field for Desktop: updated download, comet image, and desktop copy.
+- Games page and site references limited to released titles plus the Tornado Evolution and Wizard Idle Defense coming-soon exceptions.
+
 ## 2026-12-14
 
 ### Added
