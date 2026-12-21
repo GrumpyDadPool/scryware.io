@@ -2,6 +2,11 @@
 
 All notable changes to scryware.io are documented here.
 
+## 2026-12-21
+
+### Changed
+- The Umbra Field for Desktop version file for the current desktop build is now hosted on the site.
+
 ## 2026-12-17
 
 ### Changed
